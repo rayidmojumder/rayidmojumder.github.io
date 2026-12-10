@@ -6,10 +6,10 @@ window.PORTFOLIO = {
     "role": "Ph.D. researcher · Electrical Engineering",
     "institution": "The Pennsylvania State University",
     "location": "University Park, Penn State",
-    "photo": "assets/Rayid_Cleanroom.jpg",
+    "photo": "assets/Rayid_Award.jpg",
     "photoAlt": "Md. Rayid Hasan Mojumder inside cleanroom",
     "bio": [
-      "Ph.D. student in Electrical Engineering at Penn State researching 3D photonic interconnects in glass substrates for AI datacenter applications and advanced semiconductor packaging. Experienced in electromagnetic and photonic modeling, femtosecond-laser waveguide fabrication, TGVs, PIC-waveguide coupling, cleanroom processing, optical characterization, and system-level link analysis. Recipient of the 2026 IEEE EPS Graduate Student Grant, an IEEE ECTC Student Travel Grant, and 2025 Penn State Fox Summer Research Grant. Seeking R&D opportunities in optical interconnects, integrated photonics, microelectronics, and electronic/photonic packaging. Advised by Prof. Madhavan Swaminathan and Prof. Ning Li within the SRC JUMP 2.0 CHIMES center.",
+      "Ph.D. candidate in Electrical Engineering at Penn State researching 3D photonic interconnects in glass substrates for AI datacenter applications and advanced semiconductor packaging. Experienced in electromagnetic and photonic modeling, femtosecond-laser waveguide fabrication, TGVs, PIC-waveguide coupling, cleanroom processing, optical characterization, and system-level link analysis. Recipient of the 2026 IEEE EPS Graduate Student Grant, an IEEE ECTC Student Travel Grant, and 2025 Penn State Fox Summer Research Grant. Seeking R&D opportunities in optical interconnects, integrated photonics, microelectronics, and electronic/photonic packaging. Advised by Prof. Madhavan Swaminathan and Prof. Ning Li within the SRC JUMP 2.0 CHIMES center.",
       "Previously did research on organic neuromorphic transistors, first-principles density-functional-theory (DFT) modeling of semiconductor materials, and machine-learning-based power-system stability analysis. Completed B.Sc. and M.Sc. in Electrical and Electronic Engineering at Khulna University of Engineering & Technology (KUET), Bangladesh, and previously served as a Lecturer at Daffodil International University, Dhaka, Bangladesh."
     ],
     "interests": [
@@ -151,44 +151,6 @@ window.PORTFOLIO = {
   ],
   "publications": [
 // Submitted journal/Confernece papers
-{
-    "id": "mojumder2026massively",
-    "title": "Massively Parallel 3D Photonic Interconnects in Glass Substrates for AI Datacenter Applications",
-    "authors": "Rayid Mojumder, Ziyu Guo, Ning Li, Madhavan Swaminathan",
-    "year": 2026,
-    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "doi": "",
-    "url": "",
-    "pdf": "",
-    "abstract": "",
-    "bibtex": "@unpublished{mojumder2026massively,\n  title = {Massively Parallel {3D} Photonic Interconnects in Glass Substrates for {AI} Datacenter Applications},\n  author = {Mojumder, Rayid and Guo, Ziyu and Li, Ning and Swaminathan, Madhavan},\n  year = {2026},\n  note = {Submitted to IEEE Transactions on Components, Packaging and Manufacturing Technology}\n}",
-    "type": "Journal",
-    "topic": "photonics",
-    "status": "Submitted",
-    "citations": null
-  },
-  {
-    "id": "mojumder2027panelscale",
-    "title": "Panel-Scale 3D Photonic Interconnects in Glass Substrate with Through Glass Vias, Cavities, and Redistribution Layers for AI Datacenter Applications",
-    "authors": "Md Rayid Hasan Mojumder, Ziyu Guo, Ning Li, Madhavan Swaminathan",
-    "year": 2027,
-    "venue": "IEEE Electronic Components and Technology Conference (ECTC)",
-    "volume": "",
-    "number": "",
-    "pages": "",
-    "doi": "",
-    "url": "",
-    "pdf": "",
-    "abstract": "",
-    "bibtex": "@unpublished{mojumder2027panelscale,\n  title = {Panel-Scale {3D} Photonic Interconnects in Glass Substrate with Through Glass Vias, Cavities, and Redistribution Layers for {AI} Datacenter Applications},\n  author = {Mojumder, Md Rayid Hasan and Guo, Ziyu and Li, Ning and Swaminathan, Madhavan},\n  year = {2027},\n  note = {Abstract submitted to IEEE Electronic Components and Technology Conference (ECTC)}\n}",
-    "type": "Conference",
-    "topic": "photonics",
-    "status": "Abstract submitted",
-    "citations": null
-  },
   {
     "id": "juberi2027photonic",
     "title": "Photonic Interconnects in Glass Substrates for Addressing Bandwidth Density and Energy Efficiency for AI Datacenters",
@@ -207,7 +169,70 @@ window.PORTFOLIO = {
     "topic": "photonics",
     "status": "Abstract submitted",
     "citations": null
+  }, 
+
+    {
+    "id": "guo2027cleo",
+    "title": "Micromirrors in Glass Substrates for Three-Dimensional Optical Routing",
+    "authors": "Ziyu Guo, Md Rayid Hasan Mojumder, Zhiwen Liu, Madhavan Swaminathan, Ning Li",
+    "year": 2027,
+    "venue": "Conference on Lasers and Electro-Optics (CLEO)",
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "abstract": "",
+//    "bibtex": "@unpublished{guo2027cleo,\n  title = {icromirrors in Glass Substrates for Three-Dimensional Optical Routing},\n  author = },\n  year = {2027},\n  note = {Abstract submitted to IEEE Electronic Components and Technology Conference (ECTC)}\n}",
+    "type": "Conference",
+    "topic": "photonics",
+    "status": "Abstract submitted",
+    "citations": null
+  }, 
+    
+// Accepted journal/Confernece papers
+
+    {
+    "id": "mojumder2026massively",
+    "title": "Massively Parallel 3D Photonic Interconnects in Glass Substrates for AI Datacenter Applications",
+    "authors": "Rayid Mojumder, Ziyu Guo, Ning Li, Madhavan Swaminathan",
+    "year": 2026,
+    "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "abstract": "",
+    "bibtex": "@unpublished{mojumder2026massively,\n  title = {Massively Parallel {3D} Photonic Interconnects in Glass Substrates for {AI} Datacenter Applications},\n  author = {Mojumder, Rayid and Guo, Ziyu and Li, Ning and Swaminathan, Madhavan},\n  year = {2026},\n  note = {Submitted to IEEE Transactions on Components, Packaging and Manufacturing Technology}\n}",
+    "type": "Journal",
+    "topic": "photonics",
+    "status": "Accepted",
+    "citations": null
   },
+    
+  {
+    "id": "mojumder2027panelscale",
+    "title": "Panel-Scale 3D Photonic Interconnects in Glass Substrate with Through Glass Vias, Cavities, and Redistribution Layers for AI Datacenter Applications",
+    "authors": "Md Rayid Hasan Mojumder, Ziyu Guo, Ning Li, Madhavan Swaminathan",
+    "year": 2027,
+    "venue": "IEEE Electronic Components and Technology Conference (ECTC)",
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "abstract": "",
+    "bibtex": "@unpublished{mojumder2027panelscale,\n  title = {Panel-Scale {3D} Photonic Interconnects in Glass Substrate with Through Glass Vias, Cavities, and Redistribution Layers for {AI} Datacenter Applications},\n  author = {Mojumder, Md Rayid Hasan and Guo, Ziyu and Li, Ning and Swaminathan, Madhavan},\n  year = {2027},\n  note = {Abstract submitted to IEEE Electronic Components and Technology Conference (ECTC)}\n}",
+    "type": "Conference",
+    "topic": "photonics",
+    "status": "Accepted",
+    "citations": null
+  },
+
  // Published journal/Confernece papers
     {
       "id": "11561307",
